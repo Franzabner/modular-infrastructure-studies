@@ -1,0 +1,24 @@
+flowchart TD
+  input["Candidate artifact"]
+  classify["Classify: public, private, sealed, or mixed"]
+  public["Public-safe study artifact"]
+  private["Private/not-public"]
+  sealed["Sealed source held out"]
+  review["Human boundary review"]
+
+  input --> classify
+  classify --> public
+  classify --> private
+  classify --> sealed
+  public --> review
+  review --> public
+
+  classDef public fill:#e8f5ff,stroke:#2f6f9f,color:#111;
+  classDef private fill:#ececec,stroke:#555,color:#111;
+  classDef sealed fill:#f7e0e0,stroke:#9f2f2f,color:#111;
+  classDef review fill:#fff6d8,stroke:#a37500,color:#111;
+
+  class public public;
+  class private private;
+  class sealed sealed;
+  class review review;
