@@ -1,12 +1,12 @@
 # Modular Infrastructure Studies
 
-Status: `scaffolded` local-only  
-Publication state: not published  
+Status: `scaffolded`
+Publication state: public scaffold
 Release state: not released
 
 ## What This Repo Is
 
-`modular-infrastructure-studies` is a local-only scaffold for public-safe modular infrastructure and rack-scale systems studies.
+`modular-infrastructure-studies` is a public scaffold for public-safe modular infrastructure and rack-scale systems studies.
 
 ## Why It Exists
 
@@ -61,15 +61,15 @@ Validation requires:
 - assumptions review;
 - simplified calculation review;
 - public-claim review;
-- human review before publication, pinning, metadata work, or proof-stack routing.
+- human review before pinning, metadata work, or proof-stack routing.
 
 ## Current Status
 
 | Field | Status |
 | --- | --- |
-| Local scaffold | `scaffolded` |
-| Public GitHub repo | `planned` |
-| Published artifact | `private/not-public` |
+| Public scaffold | `scaffolded` |
+| Public GitHub repo | `published scaffold` |
+| Published artifact | `scaffolded` |
 | Released artifact | `private/not-public` |
 | Profile routing | `planned` |
 | Proof-stack routing | `planned` |
@@ -85,4 +85,4 @@ Future public routing must flow through:
 - `Franzabner` profile route after human approval;
 - `franzabner-proof-stack` proof row after local scaffold validation.
 
-This repository must not be linked as live public proof until human review approves the local scaffold.
+This repository must not be linked as live public proof until human review approves proof use.

@@ -11,7 +11,7 @@ A modular infrastructure study needs a repeatable way to reason about service ac
 
 `scaffolded`
 
-This artifact is a local-only public-safe study. It is not `published`, not `released`, and not routed as external proof.
+This artifact is a public, scaffolded, public-safe study. It is not `released` and not routed as external proof.
 
 ## Synthetic Modular Infrastructure Context
 
@@ -109,7 +109,7 @@ flowchart LR
 | 1. Boundary review | Confirm every assumption is synthetic, qualitative, and publication-safe. | Production rack topology, real topology, customer infrastructure, private measurements, and sealed geometry. |
 | 2. Diagram review | Check that Mermaid diagrams show only generic service zones and review flow. | Real facility layout, production CAD, site routing, and internal product names. |
 | 3. Assumption review | Confirm load, airflow, and access language uses qualitative classes only. | Live load data, measured thermal results, private electrical data, and deployment constraints. |
-| 4. Public artifact review | Decide whether the study can move from local-only scaffold to a reviewed public artifact. | Any source that requires private/not-public or sealed handling. |
+| 4. Public artifact review | Confirm whether the public scaffold remains suitable as a reviewed public artifact. | Any source that requires private/not-public or sealed handling. |
 | 5. Proof routing review | Add profile or proof-stack references only after human approval. | Public claims without evidence, metadata updates, and publication steps. |
 
 ## What This Proves

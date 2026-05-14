@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a local-only Phase 2 scaffold for `modular-infrastructure-studies`.
+This repository is a public Phase 2 scaffold for `modular-infrastructure-studies`.
 
 ## Scope
 
@@ -23,8 +23,8 @@ Work in this repository must stay public-safe, synthetic, and review-gated. The 
 
 Use only `planned`, `scaffolded`, `published`, `released`, `paused`, `deprecated`, or `private/not-public`.
 
-This local scaffold starts as `scaffolded`. It is not published and not released.
+This public scaffold remains `scaffolded`. It is not released.
 
 ## Validation
 
-Before any commit, publication, profile routing, or proof-stack routing, run `scripts/validate-public-boundary.sh` and complete human boundary review.
+Before any commit, profile routing, proof-stack routing, release, or metadata work, run `scripts/validate-public-boundary.sh` and complete human boundary review.
