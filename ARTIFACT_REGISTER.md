@@ -12,4 +12,4 @@ Status: `scaffolded`
 | Simplified airflow note | `simulation-notes/simplified-airflow-note.md` | `scaffolded` | Conceptual only. |
 | Simplified power envelope note | `simulation-notes/simplified-power-envelope-note.md` | `scaffolded` | Conceptual only. |
 
-No artifact is `published` or `released`.
+Published artifacts remain `scaffolded`. No artifact is `released`.

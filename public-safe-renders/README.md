@@ -2,7 +2,7 @@
 
 Status: `scaffolded`
 
-No renders are included in this local scaffold.
+No renders are included in this public scaffold.
 
 ## Render Policy
 

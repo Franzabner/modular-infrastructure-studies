@@ -6,7 +6,7 @@ Status: `scaffolded`
 
 | Claim | Status | Evidence |
 | --- | --- | --- |
-| This is a local-only scaffold for public-safe modular infrastructure studies. | `scaffolded` | Local file tree and validation notes. |
+| This is a public GitHub scaffold for public-safe modular infrastructure studies. | `scaffolded` | Public GitHub repo, file tree, and validation notes. |
 | Studies use synthetic assumptions and diagrams. | `scaffolded` | Study files and boundary notes. |
 | Public routing requires proof-stack and human review. | `planned` | `VALIDATION.md` and `REVIEW_LOG.md`. |
 
@@ -30,4 +30,4 @@ Do not claim:
 - customer infrastructure;
 - private measurements;
 - released artifact status;
-- public GitHub availability before creation and review.
+- release, deployment, certification, or proof completion from public GitHub availability.
